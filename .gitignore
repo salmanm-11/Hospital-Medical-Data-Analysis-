@@ -1,0 +1,14 @@
+# Office temporary lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
