@@ -1,4 +1,4 @@
-# ?? Hospital Medical Data Analysis using SQL & MySQL
+#  Hospital Medical Data Analysis using SQL & MySQL
 
 [![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![SQL](https://img.shields.io/badge/SQL-Advanced_Queries-CC292B?style=for-the-badge&logo=databricks&logoColor=white)]()
@@ -10,14 +10,14 @@ An end-to-end relational database analytics project built on **MySQL** analyzing
 
 ---
 
-## ?? Table of Contents
+## Table of Contents
 - [Executive Summary](#-executive-summary)
 - [Database Architecture & Entity-Relationship Model](#-database-architecture--entity-relationship-model)
 - [Schema & Data Dictionary](#-schema--data-dictionary)
 - [SQL Queries & Healthcare Solutions](#-sql-queries--healthcare-solutions)
-  - [Part 1: Foundational Filtering & Basic Demographics (Q1 – Q10)](#part-1-foundational-filtering--basic-demographics-q1--q10)
-  - [Part 2: Admissions, Aggregations & Date Analysis (Q11 – Q18)](#part-2-admissions-aggregations--date-analysis-q11--q18)
-  - [Part 3: Relational Joins, Clinical Diagnostics & Advanced Calculations (Q19 – Q34)](#part-3-relational-joins-clinical-diagnostics--advanced-calculations-q19--q34)
+  - [Part 1: Foundational Filtering & Basic Demographics (Q1 â€“ Q10)](#part-1-foundational-filtering--basic-demographics-q1--q10)
+  - [Part 2: Admissions, Aggregations & Date Analysis (Q11 â€“ Q18)](#part-2-admissions-aggregations--date-analysis-q11--q18)
+  - [Part 3: Relational Joins, Clinical Diagnostics & Advanced Calculations (Q19 â€“ Q34)](#part-3-relational-joins-clinical-diagnostics--advanced-calculations-q19--q34)
 - [Key Clinical & Operational Insights](#-key-clinical--operational-insights)
 - [Repository Structure](#-repository-structure)
 - [How to Set Up & Execute](#-how-to-set-up--execute)
@@ -25,21 +25,21 @@ An end-to-end relational database analytics project built on **MySQL** analyzing
 
 ---
 
-## ?? Executive Summary
+## Executive Summary
 
 Modern hospital networks generate intricate transactional records spanning patient registrations, clinical diagnostics, admission/discharge timelines, and physician specialties. Extracting operational efficiency metrics and clinical trends requires advanced relational querying and data hygiene.
 
 This project investigates the project_medical_data_history database, solving **34 analytical business problems** ranging from foundational patient filtering and data standardization to multi-table joins, subqueries, group-by aggregations, conditional case expressions, and clinical BMI calculations.
 
 ### Core Analytical Competencies Demonstrated:
-- **Data Hygiene & DML Updates:** Standardizing missing clinical values (NULL to 'NKA' — No Known Allergies).
+- **Data Hygiene & DML Updates:** Standardizing missing clinical values (NULL to 'NKA' â€” No Known Allergies).
 - **Relational Integrity & Multi-Table Joins:** Linking patients, hospital admissions, attending physicians, and geographical provinces.
 - **Demographic & Clinical Segmentation:** Grouping patients into weight buckets, identifying top allergy frequencies, and calculating obesity via WHO BMI formulas.
 - **Temporal & Cohort Analysis:** Evaluating admissions by day of the month, detecting same-day discharges, and tracking decade-based birth cohorts.
 
 ---
 
-## ??? Database Architecture & Entity-Relationship Model
+## Database Architecture & Entity-Relationship Model
 
 The relational database project_medical_data_history comprises 4 interconnected entities:
 
@@ -85,7 +85,7 @@ erDiagram
 
 ---
 
-## ?? Schema & Data Dictionary
+## Schema & Data Dictionary
 
 | Table Name | Column Name | Data Type | Key Type | Description |
 | :--- | :--- | :--- | :--- | :--- |
@@ -113,9 +113,9 @@ erDiagram
 
 ---
 
-## ?? SQL Queries & Healthcare Solutions
+## SQL Queries & Healthcare Solutions
 
-### Part 1: Foundational Filtering & Basic Demographics (Q1 – Q10)
+### Part 1: Foundational Filtering & Basic Demographics (Q1 â€“ Q10)
 
 #### Q1. Male Patient Demographics
 `sql
@@ -200,7 +200,7 @@ WHERE patient_id IN (1, 45, 534, 879, 1000);
 
 ---
 
-### Part 2: Admissions, Aggregations & Date Analysis (Q11 – Q18)
+### Part 2: Admissions, Aggregations & Date Analysis (Q11 â€“ Q18)
 
 #### Q11. Overall Hospital Admissions Volume
 `sql
@@ -269,7 +269,7 @@ WHERE first_name LIKE 's%s'
 
 ---
 
-### Part 3: Relational Joins, Clinical Diagnostics & Advanced Calculations (Q19 – Q34)
+### Part 3: Relational Joins, Clinical Diagnostics & Advanced Calculations (Q19 â€“ Q34)
 
 #### Q19. Patients Diagnosed with Dementia
 `sql
@@ -425,37 +425,37 @@ WHERE a.diagnosis = 'Epilepsy'
 
 ---
 
-## ?? Repository Structure
+## Repository Structure
 
 `	ext
 Hospital-Medical-Data-Analysis-/
-¦
+Â¦
 +-- hospital_medical_data_analysis.sql     # Master SQL script with DDL schema and all 34 solved queries
 +-- SQL_Assignment_code.sql                # Original SQL query code script
 +-- Internship_SQL_Assignment.sql          # Assignment question SQL script
-¦
+Â¦
 +-- patients.csv                           # Cleaned patient master transactional records
 +-- new.csv                                # Raw patient dataset
-¦
+Â¦
 +-- SQL_Assignment.xlsx                    # Complete Excel workbook with 34 query result worksheets
 +-- Internship_SQL_Assignment.xlsx         # Multi-sheet assignment query outputs
-¦
+Â¦
 +-- file/                                  # Project medical history workbooks
-¦   +-- assissment_patients_data.xlsx      # Patient demographic analysis workbook
-¦   +-- Medical data history 1.csv.xlsx    # Medical data history volume sheets
-¦   +-- Medical-Data-History-.xlsx         # Query results workbook (Q19 - Q26)
-¦
+Â¦   +-- assissment_patients_data.xlsx      # Patient demographic analysis workbook
+Â¦   +-- Medical data history 1.csv.xlsx    # Medical data history volume sheets
+Â¦   +-- Medical-Data-History-.xlsx         # Query results workbook (Q19 - Q26)
+Â¦
 +-- member 1/                              # Individual query result CSVs (Q1 to Q9)
-¦   +-- Q1_Male_Patients.csv
-¦   +-- Q2_No_Allergies.csv
-¦   +-- Q3_First_Name_Starts_C.csv
-¦   +-- Q4_Weight_100_To_120.csv
-¦   +-- Q5_Update_Allergies_NKA.csv
-¦   +-- Q6_Full_Name_Concat.csv
-¦   +-- Q7_Patient_Province_Name.csv
-¦   +-- Q8_Birth_Year_2010_Count.csv
-¦   +-- Q9_Tallest_Patient.csv
-¦
+Â¦   +-- Q1_Male_Patients.csv
+Â¦   +-- Q2_No_Allergies.csv
+Â¦   +-- Q3_First_Name_Starts_C.csv
+Â¦   +-- Q4_Weight_100_To_120.csv
+Â¦   +-- Q5_Update_Allergies_NKA.csv
+Â¦   +-- Q6_Full_Name_Concat.csv
+Â¦   +-- Q7_Patient_Province_Name.csv
+Â¦   +-- Q8_Birth_Year_2010_Count.csv
+Â¦   +-- Q9_Tallest_Patient.csv
+Â¦
 +-- Q10.csv to Q18.csv                     # Individual query result CSVs (Q10 to Q18)
 +-- LICENSE                                # MIT License
 +-- .gitignore                             # Git exclusion configuration
@@ -488,9 +488,9 @@ Hospital-Medical-Data-Analysis-/
 
 ---
 
-## ?? Author & Contact
+## Author & Contact
 
-- **Salman Mohammed** — [GitHub Profile](https://github.com/salmanm-11)
+- **Salman Mohammed** â€” [GitHub Profile](https://github.com/salmanm-11)
 - **Role:** Data Analyst & SQL Developer
 - **Domain:** Healthcare Data Analytics & Relational Databases
 
